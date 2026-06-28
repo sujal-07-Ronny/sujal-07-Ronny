@@ -7,7 +7,7 @@
 ╚═══════════════════════════════════════════════════════╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=500&lines=DevOps+%26+Cloud+Engineer+%F0%9F%9A%80;AWS+Certified+%E2%98%81%EF%B8%8F;Kubernetes+%7C+Docker+%7C+Terraform;CI%2FCD+%7C+DevSecOps+%7C+IaC;Open+to+Opportunities+%F0%9F%9F%A2" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=500&lines=DevOps+%26+Cloud+Engineer+%F0%9F%9A%80;AWS+Certified+%E2%98%81%EF%B8%8F;Kubernetes+%7C+Docker+%7C+Terraform;CI%2FCD+%7C+DevSecOps+%7C+IaC" alt="Typing SVG" />
 
 </div>
 
@@ -122,53 +122,11 @@ Latthe Education Society Polytechnic · **81%** · 2021
 
 ---
 
-## `$ top — github stats`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sujal-07-Ronny&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=e6edf3&ring_color=3fb950" height="165" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujal-07-Ronny&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=e6edf3" height="165" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sujal-07-Ronny&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&sideLabels=8b949e&dates=8b949e&stroke=21262d" />
-
-</div>
-
----
-
-## `$ git trophy --show`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sujal-07-Ronny&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=6" />
-
-</div>
-
----
-
-## `$ watch -n1 contribution-snake`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujal-07-Ronny/sujal-07-Ronny/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujal-07-Ronny/sujal-07-Ronny/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/sujal-07-Ronny/sujal-07-Ronny/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
 ## `$ ping sujal`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujal-shaha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujal-shaha-15832b286/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sujal-07-Ronny)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujalshaha974@gmail.com)
 
