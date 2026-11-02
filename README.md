@@ -62,7 +62,7 @@ status     : Open to opportunities 🟢
 ## `$ cat projects.log`
 
 ### 🔷 High-Availability Container Orchestration & Observability
-> **AWS EKS · Kubernetes · Route 53 · CloudWatch · SNS** — *May 2026*
+> **AWS EKS · Kubernetes · Route 53 · CloudWatch · SNS**
 
 - Deployed containerized app on **Amazon EKS** using Kubernetes Deployments & LoadBalancer Services
 - Integrated **Route 53** with custom GoDaddy domain for traffic routing
@@ -71,7 +71,7 @@ status     : Open to opportunities 🟢
 ---
 
 ### 🔶 Automated Secure Software Delivery Pipeline
-> **Jenkins · SonarQube · Trivy · Docker** — *April 2026*
+> **Jenkins · SonarQube · Trivy · Docker** 
 
 - Built a **Jenkins CI/CD pipeline** for automated source code integration & Docker image builds
 - Integrated **SonarQube** for static code analysis — bugs, vulnerabilities & code smells
@@ -80,13 +80,21 @@ status     : Open to opportunities 🟢
 ---
 
 ### 🔷 Infrastructure Provisioning & Secure Web App Deployment
-> **AWS EC2 · Terraform · Docker · Nginx · Certbot** — *May 2026*
+> **AWS EC2 · Terraform · Docker · Nginx · Certbot** 
 
 - Provisioned AWS infra using **Terraform IaC** — EC2 instances & Security Groups automated
 - Deployed containerized app with **Docker** + configured **Nginx** as reverse proxy
 - Secured traffic with **Certbot SSL/TLS** certificates on custom GoDaddy domain
 
 ---
+
+### 🔶 Cloud Observability & Log Monitoring
+> **AWS EC2 · Datadog · Splunk Cloud**
+
+- Monitored AWS EC2 infrastructure using **Datadog dashboards** to track CPU, memory, disk and network utilization.
+- Configured **Datadog monitors and alerts** to identify resource utilization issues and infrastructure performance problems.
+- Analyzed EC2 system logs in **Splunk Cloud** to investigate errors, failed services and out-of-memory events.
+- Used log analysis and monitoring insights to support troubleshooting and improve infrastructure visibility.
 
 ## `$ cat experience.yaml`
 
